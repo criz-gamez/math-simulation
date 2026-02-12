@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Game Hub</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+    h1 {
+      color: red;
+    }
+    .game {
+      margin: 20px;
+    }
+    iframe {
+      border: none;
+      width: 800px;
+      height: 500px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎮 My Game Hub</h1>
+<p>Free browser games I can play anywhere</p>
+
+<div class="game">
+  <h2>FNAF-style fan game (legal)</h2>
+  <iframe src="PUT-GAME-LINK-HERE"></iframe>
+</div>
+
+<div class="game">
+  <h2>Retro Game</h2>
+  <iframe src="https://www.retrogames.cc/embed/40791-super-mario-bros.html"></iframe>
+</div>
+
+</body>
+</html>
